@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "707812380297",
+    "project_id": "truthshield-f6080",
+    "storage_bucket": "truthshield-f6080.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707812380297:android:40fe17ffaa4a4faf8d8058",
+        "android_client_info": {
+          "package_name": "com.example.truthshield"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd3tEcEGy_3wi0_wVj-tgaCuRruR3_nOk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
