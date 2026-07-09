@@ -7,25 +7,34 @@ import com.example.truthshield.ui.screens.HistoryScreen
 import com.example.truthshield.ui.screens.SettingsScreen
 import com.example.truthshield.ui.screens.ResultScreen
 import com.example.truthshield.ui.screens.DetectionScreen
+import com.example.truthshield.ui.screens.PreviewScreen
+import com.example.truthshield.ui.screens.DetectionDetailScreen
+
 @Composable
-fun NavGraph() {
+fun NavGraph(
+    openPreview: Boolean = false
+) {
 
     val navController = rememberNavController()
 
+    val startDestination =
+        if (openPreview) "preview" else "home"
+
     NavHost(
         navController = navController,
-        startDestination = "home"
+        startDestination = startDestination
     ) {
 
         composable("home") {
             HomeScreen(navController)
         }
+
         composable("detection") {
-            DetectionScreen()
+            DetectionScreen(navController)
         }
 
         composable("history") {
-            HistoryScreen()
+            HistoryScreen(navController)
         }
 
         composable("settings") {
@@ -35,6 +44,12 @@ fun NavGraph() {
         composable("result") {
             ResultScreen()
         }
+
+        composable("preview") {
+            PreviewScreen(navController)
+        }
+        composable("detail") {
+            DetectionDetailScreen()
+        }
     }
 }
-
